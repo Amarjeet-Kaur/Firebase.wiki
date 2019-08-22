@@ -11,7 +11,7 @@ The Firebase Realtime Database is a cloud-hosted database. Data is stored as JSO
 <code snippet>
 	
 <Screenshot>
-![](https://user-images.githubusercontent.com/38749215/63513295-6ca77b80-c503-11e9-8fa5-af13fc471fe8.PNG)
+![Firebase Database Screenshot](https://user-images.githubusercontent.com/38749215/63513295-6ca77b80-c503-11e9-8fa5-af13fc471fe8.PNG)
 1. Create a project in Android and register that project with Firebase and download the  JSON File. Add that File to the Android Project.
 2. In Android App, add dependency for Firebase Database.
 3. In main class, get the reference of the Database.
